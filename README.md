@@ -15,8 +15,7 @@ npm run dev
 
 1. Set the hosting project root to this directory if the repository contains other projects.
 2. Install with `npm ci` and build with `npm run build`. Publish the generated `dist/` directory over HTTPS. The build uses relative asset URLs so it can also be hosted under a subdirectory.
-3. Before launch, replace the placeholder email, confirm the phone number, and confirm permission to publish the logo and project photos listed in [ASSET-CREDITS.md](ASSET-CREDITS.md).
-4. After launch, open the published site on a phone and check the four section links below, the gallery, and the call, text, and email links.
+3. After launch, open the published site on a phone and check the four section links below, the gallery, and the call, text, and email links.
 
 `npm run preview` serves the production build locally for review. No backend or environment secrets are required.
 
@@ -30,12 +29,9 @@ npm run dev
 
 - [Accessibility features and checks](ACCESSIBILITY.md)
 - [Project rights and permissions](LICENSE.md)
-- [Image and logo credits](ASSET-CREDITS.md)
 - [Third-party runtime license notices](public/third-party-notices.txt), copied into the published build
 
-## QR destinations
-
-Use the final published site URL for general business cards. Add one of these fragments to link directly to a section.
+## Destinations
 
 | Fragment | Destination |
 | --- | --- |
