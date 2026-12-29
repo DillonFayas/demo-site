@@ -3,7 +3,7 @@ export const business = {
   fullName: 'Rise N’ Shine Exterior Gutter & Window Cleaning LLC',
   area: 'We serve Green Bay and all surrounding areas',
   phone: { number: '+19206092978', display: '(920) 609-2978' },
-  email: 'hello@example.com',
+  email: 'risenshinellc23@gmail.com',
   facebook: 'https://www.facebook.com/profile.php?id=100095638897874',
 } as const
 
