@@ -14,7 +14,7 @@ export function Contact() {
           <EstimateLinks />
           <div>
             <a className="button button-outline" href={`mailto:${business.email}`}><Icon name="mail" /> Email to schedule or chat</a>
-            <p className="contact-detail">{business.email} (placeholder)</p>
+            <p className="contact-detail">{business.email}</p>
           </div>
         </div>
       </div>
